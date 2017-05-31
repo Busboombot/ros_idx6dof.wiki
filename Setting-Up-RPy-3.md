@@ -33,4 +33,4 @@ dns-nameservers 192.168.1.177 192.168.1.178
 ```
 Change `192.168.2.24` to be the machines IP address. 
 
-
+Install ROS according to: http://wiki.ros.org/kinetic/Installation/Ubuntu
