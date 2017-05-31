@@ -61,3 +61,13 @@ sudo apt-get install -y ros-kinetic-rosserial ros-kinetic-rosserial-python ros-k
 sudo apt-get install -y xserver-xorg-input-joystick joystick
 sudo apt-get install -y ros-kinetic-joy ros-kinetic-joy-listener ros-kinetic-joystick-drivers
 ```
+
+Get the idx6dof soruces
+
+```
+sudo mkdir /opt/idx6dof
+chown ubuntu /opt/idx6dof
+cd /opt/idx6dof
+git clone https://github.com/Busboombot/ros_idx6dof.git
+git clone https://github.com/Busboombot/idx6dof.git
+```
