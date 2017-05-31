@@ -54,4 +54,7 @@ rosdep update
 echo "source /opt/ros/kinetic/setup.bash" >> ~/.bashrc
 source ~/.bashrc
 ```
-
+Install some required packages:
+```
+sudo apt-get install ros-kinetic-rosserial
+```
