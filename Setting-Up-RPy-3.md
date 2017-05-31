@@ -56,5 +56,8 @@ source ~/.bashrc
 ```
 Install some required packages:
 ```
+
 sudo apt-get install -y ros-kinetic-rosserial ros-kinetic-rosserial-python ros-kinetic-rosserial-server ros-kinetic-rosserial-client ros-kinetic-rosserial-arduino
+sudo apt-get install -y xserver-xorg-input-joystick joystick
+sudo apt-get install -y ros-kinetic-joy ros-kinetic-joy-listener ros-kinetic-joystick-drivers
 ```
