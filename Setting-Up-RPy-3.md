@@ -57,4 +57,5 @@ source ~/.bashrc
 Install some required packages:
 ```
 sudo apt-get install ros-kinetic-rosserial
+apt-get install ros-kinetic-rosserial-python
 ```
