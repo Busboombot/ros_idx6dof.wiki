@@ -1,0 +1,36 @@
+Download the Ubuntu 16.04 image,  [ubuntu-16.04-preinstalled-server-armhf+raspi3.img.xz](http://www.finnie.org/software/raspberrypi/ubuntu-rpi3/ubuntu-16.04-preinstalled-server-armhf+raspi3.img.xz) from https://wiki.ubuntu.com/ARM/RaspberryPi
+
+Copy the image to a SD card. In a MAC, something like: 
+```
+$ diskutil list
+$ diskutil unmounDisk /dev/rdisk3
+$ xzcat ubuntu-16.04-preinstalled-server-armhf+raspi3.img.xz | sudo dd bs=4M of=/dev/rdisk3
+```
+Log in change the host name in:
+* /etc/hosts
+*/etc/hostname
+
+Get rid of Cloud Init
+```
+echo 'datasource_list: [ None ]' | sudo -s tee /etc/cloud/cloud.cfg.d/90_dpkg.cfg
+sudo apt-get purge cloud-init
+sudo rm -rf /etc/cloud/; sudo rm -rf /var/lib/cloud/
+```
+Delete the cloud init file for dynamic ip addresses
+```
+rm 50-cloud-init.cfg 
+```
+
+Create a new config file for static ip addresses in `/etc/network/interfaces.d/50-static.cf`:
+
+```
+auto eth0
+iface eth0 inet static
+address 192.168.2.24
+netmask 255.255.248.0
+gateway 192.168.0.1
+dns-nameservers 192.168.1.177 192.168.1.178
+```
+Change `192.168.2.24` to be the machines IP address. 
+
+
