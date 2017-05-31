@@ -56,6 +56,5 @@ source ~/.bashrc
 ```
 Install some required packages:
 ```
-sudo apt-get install ros-kinetic-rosserial
-apt-get install ros-kinetic-rosserial-python
+sudo apt-get install -y ros-kinetic-rosserial ros-kinetic-rosserial-python ros-kinetic-rosserial-server ros-kinetic-rosserial-client ros-kinetic-rosserial-arduino
 ```
