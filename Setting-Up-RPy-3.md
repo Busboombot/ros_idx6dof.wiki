@@ -11,7 +11,7 @@ For which ever 'diskX' is reported by `diskutil list`
 
 Log in change the host name in:
 * /etc/hosts
-*/etc/hostname
+* /etc/hostname
 
 Get rid of Cloud Init
 ```
