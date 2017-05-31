@@ -2,9 +2,9 @@ Download the Ubuntu 16.04 image,  [ubuntu-16.04-preinstalled-server-armhf+raspi3
 
 Copy the image to a SD card. In a MAC, something like: 
 ```
-$ diskutil list
-$ diskutil unmounDisk /dev/rdisk3
-$ xzcat ubuntu-16.04-preinstalled-server-armhf+raspi3.img.xz | sudo dd bs=4M of=/dev/rdisk3
+diskutil list
+diskutil unmountDisk /dev/rdisk3
+xzcat ubuntu-16.04-preinstalled-server-armhf+raspi3.img.xz | sudo dd bs=4M of=/dev/rdisk3
 ```
 Log in change the host name in:
 * /etc/hosts
