@@ -91,4 +91,4 @@ After editing the udev rules, run:
 ```
 sudo udevadm control --reload-rules && sudo udevadm trigger
 ```
-
+Disable the X server: https://askubuntu.com/a/800245
