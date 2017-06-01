@@ -99,3 +99,16 @@ Make sure the SSH server starts on boot:
 ```
 sudo systemctl enable ssh
 ```
+
+Make the controllers run at startup, using robot_upstart, http://docs.ros.org/jade/api/robot_upstart/html/
+```
+rosrun robot_upstart install motion_control/motion_control.launch
+sudo systemctl daemon-reload && sudo systemctl start motion
+``
+
+Then, to start stop and disable:
+```
+sudo service motion start
+sudo service motion stop
+sudo systemctl enable motion
+
