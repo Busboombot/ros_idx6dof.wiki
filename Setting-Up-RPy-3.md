@@ -24,7 +24,7 @@ Delete the cloud init file for dynamic ip addresses
 rm 50-cloud-init.cfg 
 ```
 
-Create a new config file for static ip addresses in `/etc/network/interfaces.d/50-static.cf`:
+Create a new config file for static ip addresses in `/etc/network/interfaces.d/50-static.cfg`:
 
 ```
 auto eth0
