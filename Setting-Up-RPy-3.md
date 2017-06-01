@@ -71,3 +71,10 @@ cd /opt/idx6dof
 git clone https://github.com/Busboombot/ros_idx6dof.git
 git clone https://github.com/Busboombot/idx6dof.git
 ```
+
+Other setup:
+``
+cd /opt/idx6dof/idx6dof/trajectory
+sudo python setup.py develop`
+```
+
