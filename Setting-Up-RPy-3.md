@@ -43,7 +43,7 @@ sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main
 sudo apt-key adv --keyserver hkp://ha.pool.sks-keyservers.net:80 --recv-key 421C365BD9FF1F717815A3895523BAEEB01FA116
 sudo apt-get update
 sudo apt-get install -y ros-kinetic-desktop-full
-sudo apt-get install -y python-rosinstall
+
 ```
 
 Then, configure ROS:
@@ -58,8 +58,8 @@ Install some required packages:
 ```
 sudo apt-get-install -y byobu
 sudo apt-get install -y ros-kinetic-rosserial ros-kinetic-rosserial-python ros-kinetic-rosserial-server ros-kinetic-rosserial-client ros-kinetic-rosserial-arduino
-sudo apt-get install -y xserver-xorg-input-joystick joystick
 sudo apt-get install -y ros-kinetic-joy ros-kinetic-joy-listener ros-kinetic-joystick-drivers
+sudo apt-get install -y python-rosinstall ros-kinetic-robot-upstart
 ```
 
 Get the idx6dof soruces
