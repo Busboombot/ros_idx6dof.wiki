@@ -75,7 +75,7 @@ git clone https://github.com/Busboombot/idx6dof.git
 Other setup:
 ```
 cd /opt/idx6dof/idx6dof/trajectory
-sudo python setup.py develop`
+sudo python setup.py develop
 ```
 
 Udev rule for arduino due. Write to `/lib/udev/rules.d/70-arduino-due.rules`
