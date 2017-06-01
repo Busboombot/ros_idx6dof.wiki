@@ -73,8 +73,19 @@ git clone https://github.com/Busboombot/idx6dof.git
 ```
 
 Other setup:
-``
+```
 cd /opt/idx6dof/idx6dof/trajectory
 sudo python setup.py develop`
 ```
+
+Udev rule for arduino due. Write to `/lib/udev/rules.d/70-arduino-due.rules`
+```
+# create symlinks and set permissions on device connection
+# /lib/udev/rules.d/70-arduino-due.rules
+# update rules with: udevadm control --reload-rules
+
+SUBSYSTEMS=="usb", ATTRS{idProduct}=="003d", ATTRS{idVendor}=="2341", SYMLINK+="arduino_due", MODE="0666"
+SUBSYSTEMS=="usb", ATTRS{idProduct}=="003e", ATTRS{idVendor}=="2341", SYMLINK+="arduino_due_host" MODE="0666"
+```
+
 
