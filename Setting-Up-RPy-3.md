@@ -87,5 +87,8 @@ Udev rule for arduino due. Write to `/lib/udev/rules.d/70-arduino-due.rules`
 SUBSYSTEMS=="usb", ATTRS{idProduct}=="003d", ATTRS{idVendor}=="2341", SYMLINK+="arduino_due", MODE="0666"
 SUBSYSTEMS=="usb", ATTRS{idProduct}=="003e", ATTRS{idVendor}=="2341", SYMLINK+="arduino_due_host" MODE="0666"
 ```
-
+After editing the udev rules, run: 
+```
+sudo udevadm control --reload-rules && sudo udevadm trigger
+```
 
