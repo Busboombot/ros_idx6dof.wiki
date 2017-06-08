@@ -104,7 +104,7 @@ Make the controllers run at startup, using robot_upstart, http://docs.ros.org/ja
 ```
 rosrun robot_upstart install motion_control/motion_control.launch
 sudo systemctl daemon-reload && sudo systemctl start motion
-``
+```
 
 Then, to start stop and disable:
 ```
