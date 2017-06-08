@@ -111,4 +111,5 @@ Then, to start stop and disable:
 sudo service motion start
 sudo service motion stop
 sudo systemctl enable motion
+```
 
