@@ -107,13 +107,13 @@ If you need to dump the information for a device to create a new rule:
 udevadm info -a -p $(udevadm info -q path -n /dev/ttyACM0)
 ```
 Some important vendor codes:
-* 2341  Arduino SA
-** 2341:003e Arduino Due
-* 03eb Atmel
-** 6124 Atmel SAM chip
-* 2a03  dog hunter AG
-** 2a03:003d  Arduino Due (usb2serial)
-** 2a03:003e  Arduino Due
+- 2341  Arduino SA
+    - 2341:003e Arduino Due
+- 03eb Atmel
+    - 03eb:6124 Atmel SAM chip
+- 2a03  dog hunter AG
+    - 2a03:003d  Arduino Due (usb2serial)
+    - 2a03:003e  Arduino Due
 
 ## Services
 
