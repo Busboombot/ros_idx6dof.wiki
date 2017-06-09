@@ -77,6 +77,8 @@ Other setup:
 cd /opt/idx6dof/idx6dof/trajectory
 sudo python setup.py develop
 ```
+## USB Rules
+
 
 Udev rule for arduino due. Write to `/lib/udev/rules.d/70-arduino-due.rules`
 ```
@@ -84,8 +86,14 @@ Udev rule for arduino due. Write to `/lib/udev/rules.d/70-arduino-due.rules`
 # /lib/udev/rules.d/70-arduino-due.rules
 # update rules with: udevadm control --reload-rules
 
+# Real Arduino Due
 SUBSYSTEMS=="usb", ATTRS{idProduct}=="003d", ATTRS{idVendor}=="2341", SYMLINK+="arduino_due", MODE="0666"
 SUBSYSTEMS=="usb", ATTRS{idProduct}=="003e", ATTRS{idVendor}=="2341", SYMLINK+="arduino_due_host" MODE="0666"
+# "Dog Hunter" Clone
+SUBSYSTEMS=="usb", ATTRS{idProduct}=="003d", ATTRS{idVendor}=="2a03", SYMLINK+="arduino_due", MODE="0666"
+SUBSYSTEMS=="usb", ATTRS{idProduct}=="003e", ATTRS{idVendor}=="2a03", SYMLINK+="arduino_due_host" MODE="0666"
+# Clone, but with the Atmel SAM chip
+SUBSYSTEMS=="usb", ATTRS{idProduct}=="6124", ATTRS{idVendor}=="03eb", SYMLINK+="arduino_due_host" MODE="0666"
 ```
 
 After editing the udev rules, run: 
@@ -98,7 +106,16 @@ If you need to dump the information for a device to create a new rule:
 ```
 udevadm info -a -p $(udevadm info -q path -n /dev/ttyACM0)
 ```
+Some important vendor codes:
+* 2341  Arduino SA
+** 2341:003e Arduino Due
+* 03eb Atmel
+** 6124 Atmel SAM chip
+* 2a03  dog hunter AG
+** 2a03:003d  Arduino Due (usb2serial)
+** 2a03:003e  Arduino Due
 
+## Services
 
 Disable the X server: https://askubuntu.com/a/800245
 
