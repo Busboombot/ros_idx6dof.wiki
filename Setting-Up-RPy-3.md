@@ -93,6 +93,13 @@ After editing the udev rules, run:
 sudo udevadm control --reload-rules && sudo udevadm trigger
 ```
 
+If you need to dump the information for a device to create a new rule: 
+
+```
+udevadm info -a -p $(udevadm info -q path -n /dev/ttyACM0)
+```
+
+
 Disable the X server: https://askubuntu.com/a/800245
 
 Make sure the SSH server starts on boot: 
