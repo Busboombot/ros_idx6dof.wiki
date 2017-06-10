@@ -115,6 +115,8 @@ Some important vendor codes:
     - 2a03:003d  Arduino Due (usb2serial)
     - 2a03:003e  Arduino Due
 
+You can find these codes in the [usb ids list for linux. ](http://www.linux-usb.org/usb.ids)
+
 ## Services
 
 Disable the X server: https://askubuntu.com/a/800245
