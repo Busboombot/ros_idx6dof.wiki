@@ -94,6 +94,9 @@ SUBSYSTEMS=="usb", ATTRS{idProduct}=="003d", ATTRS{idVendor}=="2a03", SYMLINK+="
 SUBSYSTEMS=="usb", ATTRS{idProduct}=="003e", ATTRS{idVendor}=="2a03", SYMLINK+="arduino_due_host" MODE="0666"
 # Clone, but with the Atmel SAM chip
 SUBSYSTEMS=="usb", ATTRS{idProduct}=="6124", ATTRS{idVendor}=="03eb", SYMLINK+="arduino_due_host" MODE="0666"
+
+# Specific Devices
+SUBSYSTEMS=="usb", ATTRS{idProduct}=="0043", ATTRS{idVendor}=="2a03", ATTRS{serial}=="5543130393735101E001", SYMLINK+="idexpendant" MODE="0666"
 ```
 
 After editing the udev rules, run: 
@@ -109,11 +112,17 @@ udevadm info -a -p $(udevadm info -q path -n /dev/ttyACM0)
 Some important vendor codes:
 - 2341  Arduino SA
     - 2341:003e Arduino Due
+- 2a03 Arduino Srl
+    - 2a03:0043 Arduino Uno
 - 03eb Atmel
     - 03eb:6124 Atmel SAM chip
 - 2a03  dog hunter AG
     - 2a03:003d  Arduino Due (usb2serial)
     - 2a03:003e  Arduino Due
+
+Some important Serial numbers: 
+
+- 2a03:0043 (Arduino Uno) 5543130393735101E001 : A Pendant Controller
 
 You can find these codes in the [usb ids list for linux. ](http://www.linux-usb.org/usb.ids)
 
