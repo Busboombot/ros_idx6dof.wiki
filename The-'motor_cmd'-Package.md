@@ -7,7 +7,7 @@ The motor_sim.launch file launches the following packages and scripts:
 * motor_cmd_pub.py from the motor_cmd package
 * motor_command_sim.py from the motor_cmd package
 
-The launch file requires the Ip address of the machine in which the V-REP simulation is running as a parameter. This can be given as such:
+The launch file requires the Ip address of the machine in which the V-REP simulation is running as a parameter. This can be given as such:  
 `roslaunch motor_cmd motor_sim.launch vrep_ip:=ip address`
 
 # **Associated Packages**
