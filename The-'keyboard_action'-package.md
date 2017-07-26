@@ -30,7 +30,7 @@ key_control.launch launches the following packages:
 * keyboard
 * motion_control  
 
-# **Dependent Packages**
+# **Associated Packages**
 * This package is dependent on the ROS [keyboard package](http://wiki.ros.org/keyboard). The ROS keyboard package originally publishes a key up and key down topic but the package has been modified for the use of the keyboard_action package to support only key_down topic.
 * This package also publishes to the motion_control package. The motion_control package converts the sent velocity or distance commands (called segment commands) to motor commands and writes it to the Arduino serial port via Proto.
 
