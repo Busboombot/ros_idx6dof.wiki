@@ -26,9 +26,9 @@ The package accomplishes the following:
 
 # **Launch File**
 key_control.launch launches the following packages:
-*keyboard_action
-*keyboard
-*motion_control  
+* keyboard_action
+* keyboard
+* motion_control  
 
 # **Dependent Packages**
 * This package is dependent on the ROS [keyboard package](http://wiki.ros.org/keyboard). The ROS keyboard package originally publishes a key up and key down topic but the package has been modified for the use of the keyboard_action package to support only key_down topic.
